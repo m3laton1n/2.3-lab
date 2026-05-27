@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Лаба 3</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="JavaScript/data.js"></script>
+    <script src="JavaScript/table.js"></script>
+    <script src="JavaScript/chart.js"></script>
+    <script src="JavaScript/main.js"></script>
+</head>
+<body>
+    <div class="page">
+        <h3>Список самых высоких зданий</h3>
+
+        <form id="graphForm" class="graph-form">
+            <fieldset>
+                <legend>Значение по оси ОХ</legend>
+                <label><input type="radio" name="ox" value="Страна" checked> Страна</label>
+                <label><input type="radio" name="ox" value="Год"> Год</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Значение по оси ОУ</legend>
+                <div id="oy-group">
+                    <label><input type="checkbox" name="oy" value="max" checked> Максимальная высота</label>
+                    <label><input type="checkbox" name="oy" value="min"> Минимальная высота</label>
+                </div>
+                <div id="oy-error" class="error-message"></div>
+            </fieldset>
+
+            <div class="form-row">
+                <label for="chartType">Тип графика</label>
+                <select id="chartType" name="chartType">
+                    <option value="scatter" selected>Точечная диаграмма</option>
+                    <option value="bar">Гистограмма</option>
+                </select>
+            </div>
+
+            <button type="submit" id="buildChartBtn">Построить</button>
+        </form>
+
+        <svg></svg>
+
+        <button type="button" id="toggleTableBtn">Скрыть таблицу</button>
+
+        <table id="build"></table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+h3 {
+    margin-top: 0;
+}
+
+.page {
+    padding: 16px;
+}
+
+.graph-form {
+    margin-bottom: 16px;
+}
+
+.graph-form fieldset {
+    border: none;
+    padding: 0;
+    margin: 0 0 14px 0;
+}
+
+.graph-form legend {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.graph-form label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.form-row {
+    margin-bottom: 12px;
+}
+
+button,
+select {
+    padding: 4px 8px;
+    font-size: 14px;
+}
+
+svg {
+    width: 100%;
+    max-width: 1000px;
+    height: 500px;
+    display: block;
+    margin-bottom: 16px;
+}
+
+#toggleTableBtn {
+    margin-bottom: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#build th, td {
+    border: 1px solid #999;
+    padding: 6px 8px;
+}
+
+#build th {
+    background-color: #d9d9d9;
+}
+
+#build tr:nth-child(odd) {
+    background-color: #efefef;
+}
+
+#oy-group.error {
+    border: 2px solid red;
+    border-radius: 4px;
+    padding: 6px 8px;
+    display: inline-block;
+}
+
+.error-message {
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+}
